@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",                  // Modern JS output
+    "module": "ESNext",                  // Let Rollup handle modules
+    "moduleResolution": "Node",          // Node-style resolution
+    "declaration": true,                 // Generate .d.ts files
+    "declarationMap": true,              // Source maps for .d.ts
+    "outDir": "dist",                     // Build output folder
+    "rootDir": "src",                     // Source code folder
+    "strict": true,                       // Enable all strict checks
+    "esModuleInterop": true,              // Default import interoperability
+    "skipLibCheck": true,                 // Faster builds, skip lib checks
+    "forceConsistentCasingInFileNames": true, // Avoid casing issues on import
+    "resolveJsonModule": true,            // Allow importing JSON
+    "noImplicitAny": true,                // Enforce typing
+    "removeComments": false,              // Keep comments in JS build
+    "sourceMap": true                      // Generate source maps
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist", "**/*.test.ts"]
+}
